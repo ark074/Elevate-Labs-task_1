@@ -1,6 +1,6 @@
 # 🔍 Local Network Port Scan Report using Nmap
 
-> **Date:** June 23, 2025  
+> **Date:** August 14, 2025  
 > **Scanner Tool Used:** [Nmap](https://nmap.org)  
 > **Scan Command Used:**  
 ```bash
@@ -57,3 +57,4 @@ nmap -sS 192.168.1.0/24 -oN scan_results.txt
 #save  as html
 nmap -sS 192.168.1.0/24 -oX scan.xml
 xsltproc scan.xml -o scan.html
+
